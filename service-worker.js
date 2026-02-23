@@ -1,25 +1,25 @@
 const CACHE_NAME = "hoger-lager-v1";
 
 const ASSETS = [
-  "/",
-  "/index.html",
-  "/css/style.css",
-  "/index.js",
-  "/manifest.json",
-  "/images/2h.png",
-  "/images/3h.png",
-  "/images/4.png",
-  "/images/5.png",
-  "/images/6h.png",
-  "/images/7h.png",
-  "/images/8h.png",
-  "/images/9h.png",
-  "/images/ah.png",
-  "/images/jh.png",
-  "/images/kh.png",
-  "/images/qh.png",
-  "/wallpaper/casino.png",
-  "/wallpaper/HigherLower.jpg"
+  "",
+  "index.html",
+  "css/style.css",
+  "index.js",
+  "manifest.json",
+  "images/2h.png",
+  "images/3h.png",
+  "images/4.png",
+  "images/5.png",
+  "images/6h.png",
+  "images/7h.png",
+  "images/8h.png",
+  "images/9h.png",
+  "images/ah.png",
+  "images/jh.png",
+  "images/kh.png",
+  "images/qh.png",
+  "wallpaper/casino.png",
+  "wallpaper/HigherLower.jpg"
 ];
 
 // Install
